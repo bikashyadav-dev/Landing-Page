@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" oopwork — Automate the busywork, keep the judgment callscontent="width=device-width, initial-scale=1.0">
+<title>Landing Page</title>
+<meta name="description" content="Loopwork turns your team's repetitive workflows into automated loops, so people spend their time on decisions, not data entry.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scroll progress bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= NAVIGATION ================= -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#home" class="logo">
+      <span class="logo-mark"><i class="fa-solid fa-infinity"></i></span>
+      Loopwork
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#pricing" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-bg-shape shape-1"></div>
+  <div class="hero-bg-shape shape-2"></div>
+
+  <div class="hero-container">
+    <div class="hero-copy reveal">
+      <span class="eyebrow"><i class="fa-solid fa-bolt"></i> Now with autonomous triggers</span>
+      <h1 class="hero-title">
+        Automate the busywork.<br>
+        <span class="text-gradient">Keep the judgment calls.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Loopwork watches your team's repetitive work, learns the pattern, and closes the loop for you —
+        so approvals, handoffs, and status updates run themselves while your team focuses on the decisions that matter.
+      </p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn btn-primary btn-lg ripple">
+          Start automating <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#features" class="btn btn-ghost btn-lg">
+          <i class="fa-solid fa-circle-play"></i> See how it works
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="avatar-stack">
+          <span class="avatar" style="background:#2563EB">JM</span>
+          <span class="avatar" style="background:#7C3AED">AK</span>
+          <span class="avatar" style="background:#06B6D4">RS</span>
+        </div>
+        <p><strong>4,200+</strong> operations teams run on Loopwork</p>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="loop-diagram">
+        <svg class="loop-svg" viewBox="0 0 360 360" aria-hidden="true">
+          <circle class="loop-track" cx="180" cy="180" r="140" />
+          <circle class="loop-progress" cx="180" cy="180" r="140" />
+        </svg>
+
+        <div class="floating-card card-1">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <div><strong>Request received</strong><span>Auto-tagged &amp; routed</span></div>
+        </div>
+        <div class="floating-card card-2">
+          <i class="fa-solid fa-user-check"></i>
+          <div><strong>Approval sent</strong><span>To the right owner</span></div>
+        </div>
+        <div class="floating-card card-3">
+          <i class="fa-solid fa-check-double"></i>
+          <div><strong>Loop closed</strong><span>Status synced everywhere</span></div>
+        </div>
+
+        <div class="loop-core">
+          <i class="fa-solid fa-infinity"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#trusted" class="scroll-indicator" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ================= TRUSTED BY ================= -->
+<section class="trusted" id="trusted">
+  <p class="trusted-label">Trusted by operations teams at</p>
+  <div class="trusted-logos reveal">
+    <span><i class="fa-solid fa-cube"></i> Northbridge</span>
+    <span><i class="fa-solid fa-mountain"></i> Alpine Freight</span>
+    <span><i class="fa-solid fa-seedling"></i> Verdant</span>
+    <span><i class="fa-solid fa-wave-square"></i> Cadence</span>
+    <span><i class="fa-solid fa-shapes"></i> Formfactor</span>
+    <span><i class="fa-solid fa-anchor"></i> Portside</span>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="features" id="features">
+  <div class="section-head reveal">
+    <span class="eyebrow">Features</span>
+    <h2>Every step of the loop, handled</h2>
+    <p>From the first request to the final sign-off, Loopwork keeps work moving without anyone chasing it.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-icon"><i class="fa-solid fa-diagram-project"></i></div>
+      <h3>Visual workflow builder</h3>
+      <p>Drag steps into place and Loopwork wires up the triggers, conditions, and handoffs behind the scenes.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon"><i class="fa-solid fa-robot"></i></div>
+      <h3>Smart routing</h3>
+      <p>Requests land with the right person automatically, based on workload, role, and past decisions.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon"><i class="fa-solid fa-plug"></i></div>
+      <h3>200+ integrations</h3>
+      <p>Connect the tools your team already uses — no migration, no rip-and-replace.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <h3>Live loop analytics</h3>
+      <p>See exactly where work slows down, and get suggested fixes before it becomes a bottleneck.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <h3>Audit-ready by default</h3>
+      <p>Every automated action is logged, timestamped, and exportable — compliance without the spreadsheets.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon"><i class="fa-solid fa-people-arrows"></i></div>
+      <h3>Human-in-the-loop</h3>
+      <p>Set clear thresholds for what runs automatically and what waits for a person to weigh in.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="about-container">
+    <div class="about-image reveal">
+      <div class="about-image-frame">
+        <i class="fa-solid fa-layer-group about-image-icon"></i>
+      </div>
+      <div class="about-badge">
+        <i class="fa-solid fa-clock"></i>
+        <div><strong>11.4 hrs</strong><span>saved per person, weekly</span></div>
+      </div>
+    </div>
+
+    <div class="about-copy reveal">
+      <span class="eyebrow">Why Loopwork</span>
+      <h2>Built for the work that repeats, not the work that's one-off</h2>
+      <p>
+        Most tools automate a single task. Loopwork automates the whole cycle — request, review, approval, and follow-up —
+        and keeps learning from how your team actually makes decisions.
+      </p>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-number" data-target="94">0</div>
+          <span>Fewer manual handoffs (%)</span>
+          <div class="progress-bar"><div class="progress-fill" data-width="94"></div></div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-target="76">0</div>
+          <span>Faster approval cycles (%)</span>
+          <div class="progress-bar"><div class="progress-fill" data-width="76"></div></div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-target="99">0</div>
+          <span>Uptime, guaranteed (%)</span>
+          <div class="progress-bar"><div class="progress-fill" data-width="99"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="section-head reveal">
+    <span class="eyebrow">Solutions</span>
+    <h2>One platform, three ways teams use it</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+      <h3>Operations &amp; Support</h3>
+      <p>Turn tickets, requests, and escalations into loops that route, resolve, and report themselves.</p>
+      <a href="#contact" class="learn-more">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fa-solid fa-file-signature"></i></div>
+      <h3>Finance &amp; Approvals</h3>
+      <p>Purchase orders, expense sign-offs, and vendor onboarding, routed to the right approver every time.</p>
+      <a href="#contact" class="learn-more">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fa-solid fa-users-gear"></i></div>
+      <h3>People &amp; HR</h3>
+      <p>Onboarding, offboarding, and policy exceptions — handled consistently, without the manual checklist.</p>
+      <a href="#contact" class="learn-more">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATISTICS ================= -->
+<section class="stats-section">
+  <div class="stats-grid">
+    <div class="stats-item reveal">
+      <div class="stats-number" data-target="10000">0</div>
+      <span>Users</span>
+    </div>
+    <div class="stats-item reveal">
+      <div class="stats-number" data-target="98" data-suffix="%">0</div>
+      <span>Satisfaction</span>
+    </div>
+    <div class="stats-item reveal">
+      <div class="stats-number" data-target="120" data-suffix="+">0</div>
+      <span>Projects shipped</span>
+    </div>
+    <div class="stats-item reveal">
+      <div class="stats-number-text">24/7</div>
+      <span>Support</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="pricing" id="pricing">
+  <div class="section-head reveal">
+    <span class="eyebrow">Pricing</span>
+    <h2>Simple pricing, built to grow with your loops</h2>
+    <p>No setup fees. No hidden automation limits. Cancel any time.</p>
+  </div>
+
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <h3>Starter</h3>
+      <p class="pricing-desc">For small teams automating their first workflows.</p>
+      <div class="price"><span class="currency">$</span>19<span class="period">/user/mo</span></div>
+      <ul class="pricing-features">
+        <li><i class="fa-solid fa-check"></i> Up to 5 active loops</li>
+        <li><i class="fa-solid fa-check"></i> 10 integrations</li>
+        <li><i class="fa-solid fa-check"></i> Email support</li>
+        <li><i class="fa-solid fa-check"></i> Basic analytics</li>
+      </ul>
+      <a href="#contact" class="btn btn-outline">Choose Starter</a>
+    </div>
+
+    <div class="pricing-card featured reveal">
+      <span class="pricing-badge">Most popular</span>
+      <h3>Professional</h3>
+      <p class="pricing-desc">For growing teams running critical processes.</p>
+      <div class="price"><span class="currency">$</span>49<span class="period">/user/mo</span></div>
+      <ul class="pricing-features">
+        <li><i class="fa-solid fa-check"></i> Unlimited loops</li>
+        <li><i class="fa-solid fa-check"></i> 200+ integrations</li>
+        <li><i class="fa-solid fa-check"></i> Priority support</li>
+        <li><i class="fa-solid fa-check"></i> Advanced analytics</li>
+        <li><i class="fa-solid fa-check"></i> Audit log exports</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Choose Professional</a>
+    </div>
+
+    <div class="pricing-card reveal">
+      <h3>Enterprise</h3>
+      <p class="pricing-desc">For organizations that need control at scale.</p>
+      <div class="price">Custom</div>
+      <ul class="pricing-features">
+        <li><i class="fa-solid fa-check"></i> Unlimited everything</li>
+        <li><i class="fa-solid fa-check"></i> SSO &amp; SCIM</li>
+        <li><i class="fa-solid fa-check"></i> Dedicated success manager</li>
+        <li><i class="fa-solid fa-check"></i> Custom SLAs</li>
+      </ul>
+      <a href="#contact" class="btn btn-outline">Contact Sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials" id="testimonials">
+  <div class="section-head reveal">
+    <span class="eyebrow">Testimonials</span>
+    <h2>Teams that closed the loop</h2>
+  </div>
+
+  <div class="testimonial-slider reveal">
+    <div class="testimonial-track" id="testimonialTrack">
+
+      <div class="testimonial-card active">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p>"We replaced four spreadsheets and a Slack channel with one loop. Approvals that took two days now take two hours."</p>
+        <div class="testimonial-author">
+          <span class="testimonial-avatar" style="background:#2563EB">JM</span>
+          <div><strong>Jamie Ma</strong><span>Head of Ops, Northbridge</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p>"The routing logic actually learns. Six months in, it makes the same call our senior reviewers would."</p>
+        <div class="testimonial-author">
+          <span class="testimonial-avatar" style="background:#7C3AED">AK</span>
+          <div><strong>Amara Klein</strong><span>Finance Lead, Verdant</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p>"Rolling it out took an afternoon, not a quarter. Our support team was routing tickets automatically by day two."</p>
+        <div class="testimonial-author">
+          <span class="testimonial-avatar" style="background:#06B6D4">RS</span>
+          <div><strong>Reeve Solano</strong><span>Support Director, Cadence</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="testimonial-dots" id="testimonialDots"></div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq">
+  <div class="section-head reveal">
+    <span class="eyebrow">FAQ</span>
+    <h2>Questions, answered</h2>
+  </div>
+
+  <div class="faq-list reveal">
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        How long does it take to set up a first loop?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Most teams launch their first workflow in under an hour using a template, then customize routing rules as they learn what works.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        Does Loopwork replace our existing tools?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-answer">
+        <p>No. Loopwork connects to the tools you already use through 200+ integrations, so it orchestrates work instead of replacing your stack.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        Can we control what runs automatically?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Yes. Every loop has configurable thresholds, so low-risk steps run automatically while anything above your threshold waits for a person.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        What happens if we outgrow the Starter plan?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-answer">
+        <p>You can upgrade at any time and your existing loops carry over with no downtime or reconfiguration required.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        Is our data secure?
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="faq-answer">
+        <p>All data is encrypted in transit and at rest, and every automated action is logged for audit purposes by default.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="contact-container">
+    <div class="contact-copy reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's map your first loop</h2>
+      <p>Tell us about a process that eats up your team's time. We'll show you what it looks like automated.</p>
+      <ul class="contact-details">
+        <li><i class="fa-solid fa-envelope"></i> hello@loopwork.example</li>
+        <li><i class="fa-solid fa-phone"></i> +1 (555) 019-2044</li>
+        <li><i class="fa-solid fa-location-dot"></i> Remote-first, HQ in Austin, TX</li>
+      </ul>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Jordan Rivera" required>
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jordan@company.com" required>
+          <span class="form-error" id="emailError"></span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone <span class="optional">(optional)</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+          <span class="form-error" id="phoneError"></span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="What process should we automate first?" required></textarea>
+        <span class="form-error" id="messageError"></span>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg ripple full-width">
+        Send message <i class="fa-solid fa-paper-plane"></i>
+      </button>
+      <p class="form-success" id="formSuccess">
+        <i class="fa-solid fa-circle-check"></i> Thanks — we'll be in touch within one business day.
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <div class="newsletter-container reveal">
+    <h2>Get one automation idea a week</h2>
+    <p>Short, practical notes on workflows worth automating. No spam, unsubscribe any time.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="you@company.com" id="newsletterEmail" required>
+      <button type="submit" class="btn btn-primary ripple">Subscribe</button>
+    </form>
+    <span class="form-error" id="newsletterError"></span>
+    <p class="form-success" id="newsletterSuccess"><i class="fa-solid fa-circle-check"></i> You're subscribed.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><i class="fa-solid fa-infinity"></i></span>
+        Loopwork
+      </a>
+      <p>Automate the busywork. Keep the judgment calls.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Loopwork, Inc. All rights reserved.</p>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
